@@ -1,0 +1,5 @@
+{"properties": [{
+  "name": "app.secret.my-key",
+  "type": "java.lang.String",
+  "description": "A description for 'app.secret.my-key'"
+}]}

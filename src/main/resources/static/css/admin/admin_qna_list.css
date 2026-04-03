@@ -1,0 +1,88 @@
+@charset "UTF-8";
+.admin-qna-wrap {
+    max-width: 800px;
+    height: 750px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 32px 28px 42px 28px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+}
+
+.admin-qna-wrap h2 {
+    margin-bottom: 18px;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+#searchForm {
+    margin-bottom: 22px;
+    text-align: right;
+}
+
+#searchForm input[type="text"] {
+    padding: 7px 10px;
+    border: 1.2px solid #ddd;
+    border-radius: 7px;
+    width: 220px;
+    margin-right: 4px;
+}
+
+#searchForm button {
+    padding: 7px 22px;
+    background: #4a68ff;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+#searchForm button:hover { background: #2e46b3; }
+
+.qna-table-wrap { overflow-x: auto; }
+
+.qna-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+    font-size: 15px;
+}
+.qna-table th, .qna-table td {
+    border-bottom: 1px solid #e9e9e9;
+    padding: 11px 7px;
+    text-align: center;
+}
+.qna-table th {
+    background: #f6f8ff;
+    font-weight: 600;
+}
+.qna-table a {
+    color: #2252cf;
+    text-decoration: underline;
+}
+.qna-table a:hover {
+    color: #d43f00;
+}
+
+.paging-wrap {
+    text-align: center;
+    margin-top: 24px;
+}
+.page-btn {
+    display: inline-block;
+    margin: 0 4px;
+    padding: 6px 14px;
+    border-radius: 7px;
+    background: #f0f2fa;
+    color: #444;
+    text-decoration: none;
+    font-weight: 500;
+    border: 1.2px solid #e0e0e0;
+    transition: background 0.13s;
+}
+.page-btn.active, .page-btn:hover {
+    background: #4a68ff;
+    color: #fff;
+    border-color: #4463e5;
+}

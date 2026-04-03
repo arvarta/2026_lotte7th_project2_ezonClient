@@ -1,0 +1,26 @@
+.pagination-list {
+    display: flex;
+    list-style: none;
+    gap: 6px;
+    padding: 0;
+    margin: 16px 0 0 0;
+    justify-content: center;
+}
+.pagination-list li {
+    margin: 0;
+    padding: 0;
+}
+.pagination-list a {
+    display: block;
+    padding: 6px 13px;
+    border-radius: 7px;
+    color: #333;
+    text-decoration: none;
+    border: 1px solid #eee;
+    transition: background 0.16s;
+}
+.pagination-list li.active a, .pagination-list a:hover {
+    background: #df0a31;
+    color: #fff;
+    border: 1px solid #df0a31;
+}

@@ -1,0 +1,254 @@
+.cs-container {
+    width: 1140px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 38px;
+    padding: 42px 0 120px;
+    min-height: 900px;
+    font-family: '맑은 고딕', Arial, sans-serif;
+}
+.cs-container.sub {
+    width: 855px;
+    margin: 0 auto;
+    display: flex;
+    align-items: flex-start;
+    gap: 38px;
+    padding: 42px 0 120px;
+    min-height: 900px;
+    font-family: '맑은 고딕', Arial, sans-serif;
+}
+
+.cs-lnb {
+    width: 210px;
+    flex-shrink: 0;
+}
+.cs-lnb-title {
+    font-size: 28px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 32px;
+    letter-spacing: -1px;
+}
+.cs-lnb-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 0 26px 0;
+    border-bottom: 2px solid #222;
+}
+.cs-lnb-list li {
+    border-bottom: 1px solid #ececec;  /* 연한 구분선 */
+}
+.cs-lnb-list li:last-child {
+    border-bottom: none;
+}
+.cs-lnb-list a {
+    display: block;
+    font-size: 16px;
+    color: #222;
+    text-decoration: none;
+    padding: 10px 0 10px 3px;
+    border-radius: 3px;
+    font-weight: 400;
+    transition: color 0.13s;
+}
+.cs-lnb-list a:hover,
+.cs-lnb-list a:focus {
+    color: #ef2a23;
+    font-weight: 700;
+}
+
+/* 고객센터 안내 상단 박스 */
+.cs-main {
+    flex: 1;
+    min-width: 0;
+    padding-top: 0;
+}
+.cs-contact-box {
+    background: #fafafb;
+    border: 1px solid #eee;
+    border-radius: 11px;
+    padding: 32px 36px 26px 36px;
+    margin-bottom: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+.cs-contact-title {
+    font-size: 19px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 11px;
+}
+.cs-contact-number {
+    font-size: 30px;
+    font-weight: 700;
+    color: #222;
+    margin-bottom: 7px;
+}
+.cs-contact-free {
+    font-size: 15px;
+    color: #757575;
+    margin-left: 4px;
+}
+.cs-contact-desc {
+    color: #757575;
+    font-size: 15px;
+}
+.cs-inquiry-btn {
+    display: inline-block;
+    min-width: 120px;
+    padding: 11px 0;
+    font-size: 15px;
+    color: #222;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    background: #fff;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    transition: background 0.13s, color 0.13s, border 0.13s;
+}
+.cs-inquiry-btn:hover {
+    background: #ef2a23;
+    color: #fff;
+    border: 1px solid #ef2a23;
+}
+
+/* FAQ TOP5 */
+.cs-faq-title-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 0;
+    /* border-top: 1.5px solid #222; <- 제거 */
+    padding-top: 0;
+    height: 48px;
+}
+.cs-section-title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #222;
+}
+.cs-more-link {
+    font-size: 15px;
+    color: #757575;
+    text-decoration: none;
+    margin-left: 18px;
+    padding-bottom: 2px;
+    transition: color 0.14s;
+}
+.cs-more-link:hover { color: #ef2a23; }
+
+.cs-section-divider {
+    border-bottom: 1.5px solid #222;
+    margin-bottom: 0;
+    margin-top: -1px;
+}
+
+.cs-faq-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+.cs-faq-list li {
+    padding: 13px 0 13px 2px;
+    border-bottom: none;
+}
+.cs-faq-list li a {
+    display: block;
+    color: #222;
+    font-size: 15px;
+    text-decoration: none;
+    transition: color 0.13s;
+    line-height: 1.8;
+}
+.cs-faq-list li a:hover { color: #ef2a23; }
+
+/* 공지사항 */
+.cs-notice-section {
+    margin-bottom: 18px;
+}
+.cs-notice-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 7px;
+}
+.cs-notice-card {
+    flex: 1 1 0;
+    background: #fafafb;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    min-width: 220px;
+    max-width: 280px;
+    padding: 14px 18px 13px 18px;
+}
+.cs-notice-subject {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 8px;
+    word-break: keep-all;
+}
+.cs-notice-date {
+    font-size: 13px;
+    color: #888;
+}
+
+/* 컨텐츠가 없을 때 안내 메시지 */
+.cs-empty-msg {
+    padding: 30px 0 36px 0;
+    color: #b0b0b0;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 7px;
+    background: #fafafb;
+    border: 1.5px dashed #e3e3e3;
+    margin-bottom: 22px;
+}
+
+
+/* 공지사항 */
+.cs-notice-section {
+    margin-bottom: 18px;
+}
+.cs-notice-list {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 7px;
+}
+.cs-notice-card {
+    flex: 1 1 0;
+    background: #fafafb;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    min-width: 220px;
+    max-width: 280px;
+    padding: 14px 18px 13px 18px;
+}
+.cs-notice-subject {
+    font-size: 15px;
+    color: #333;
+    font-weight: 500;
+    margin-bottom: 8px;
+    word-break: keep-all;
+}
+.cs-notice-date {
+    font-size: 13px;
+    color: #888;
+}
+
+/* 컨텐츠가 없을 때 안내 메시지 */
+.cs-empty-msg {
+    padding: 30px 0 36px 0;
+    color: #b0b0b0;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 7px;
+    background: #fafafb;
+    border: 1.5px dashed #e3e3e3;
+    margin-bottom: 22px;
+}

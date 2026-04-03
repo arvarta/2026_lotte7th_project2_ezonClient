@@ -1,0 +1,53 @@
+.qna-container{max-width:900px;margin:0 auto;background:#fff;padding:30px 0;}
+.qna-title-main{font-size:25px;font-weight:600;margin-bottom:20px; padding: 0 30px;}
+.qna-tabs{display:flex;border-bottom:2px solid #ddd;margin-bottom:18px;}
+.qna-tab{background:none;border:none;font-size:16px;padding:7px 0;font-weight:500;color:#888;cursor:pointer;width:150px;text-align:center;}
+.qna-tab.active{color:#222;border-bottom:2px solid #222;}
+.qna-summary{display:flex;background:#fafbfc;border-radius:6px;border:1px solid #eee;margin-bottom:16px; width: 700px;}
+.qna-summary>div{flex:1;text-align:center;padding:18px 0;border-right:1px solid #eee;font-size:14px;}
+.qna-summary>div:last-child{border-right:none;}
+.qna-summary b{display:block;font-size:24px;margin-top:5px;font-weight:700;}
+.qna-list{margin-bottom:24px;}
+.qna-empty{text-align:center;color:#777;padding:70px 0;}
+.qna-empty .empty-icon{font-size:38px;margin-bottom:15px;}
+.qna-item{border-bottom:1px solid #eee; padding: 10px 30px; position:relative;}
+.qna-question{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;}
+.qna-title{font-size:16px;font-weight:600;display:flex;align-items:center;min-width:0;flex:1;gap:10px;}
+.qna-content-ellipsis{max-width:370px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:middle;}
+.qna-label{display:inline-block;background:#f3f4f8;color:#6a7eb0;border-radius:3px;padding:2px 8px;font-size:12px;margin-left:8px;}
+.qna-label.answered{background:#fdedf2;color:#df3e6e;}
+.qna-date{flex-shrink:0;width:130px;text-align:left;font-size:13px;color:#aaa;}
+.qna-toggle-detail{background:none;border:none;font-size:16px;color:#555;margin-left:10px;margin-right:30px;cursor:pointer;flex-shrink:0;}
+.qna-actions{position:absolute;right:25px;top:70px;}
+.qna-edit,.qna-delete{border:1px solid #d9d9d9;background:#fff;border-radius:3px;font-size:12px;color:#333;margin-left:3px;padding:2px 10px;cursor:pointer;}
+.qna-detail{background:#f8fafd;padding:26px 22px;margin-top:12px;border-radius:4px;color:#555;font-size:15px;}
+.qna-answer{background:#fff;border:1px solid #e2e7ea;border-radius:4px;padding:18px 18px 10px 18px;margin-top:16px;}
+.qna-answer b{color:#c40027;font-size:15px;}
+.qna-answer-company{font-size:13px;color:#aaa;margin-top:35px;margin-right:5px;}
+.qna-answer-date{font-size:13px;color:#aaa;margin-top:25px;}
+.qna-no-answer{color:#888;text-align:center;padding:30px 0 0 0;font-size:15px;}
+.qna-pagination{text-align:center;margin-bottom:24px;}
+.qna-pagination a{display:inline-block;margin:0 7px;font-size:15px;color:#444;text-decoration:none;border:1px solid #e5e6eb;border-radius:8px;padding:4px 12px;background:#fff;transition:0.2s;}
+.qna-pagination a:hover{background:#f3f4f8;color:#e14c5a;border-color:#e14c5a;}
+.qna-pagination .page-active{display:inline-block;margin:0 7px;font-size:15px;background:#111;color:#fff;border-radius:8px;padding:4px 12px;font-weight:700;border:1px solid #111;}
+.qna-item.open .qna-detail{display:block!important;}
+.qna-item .qna-detail{display:none;}
+#qna-delete-modal{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.20);z-index:1100;}
+#qna-delete-modal #qna-edit-modal .modal-bg { position:fixed; left:0;top:0;right:0;bottom:0; background:rgba(0,0,0,0.20);}
+#qna-delete-modal .modal-content{width:380px;margin:160px auto;background:#fff;border-radius:12px;padding:32px 32px 24px 32px;box-shadow:0 2px 10px 0 rgba(0,0,0,0.12);text-align:center;}
+#qna-delete-modal button{min-width:70px;padding:8px 0;border:0;border-radius:6px;background:#e5e6eb;color:#222;font-size:15px;margin:0 8px;cursor:pointer;}
+#qna-delete-modal #qna-delete-confirm{background:#3746a2;color:#fff;}
+#qna-edit-modal{
+    position:fixed;left:0;top:0;right:0;bottom:0;
+    background:rgba(0,0,0,0.20);z-index:1200;
+}
+#qna-edit-modal .modal-content{ position:relative; z-index:11;
+    width:380px;margin:160px auto;background:#fff;
+    border-radius:12px;padding:32px 32px 24px 32px;
+    box-shadow:0 2px 10px 0 rgba(0,0,0,0.12);
+    text-align:center;
+}
+#qna-edit-modal button{
+    min-width:70px;padding:8px 0;border:0;border-radius:6px;
+    background:#e5e6eb;color:#222;font-size:15px;margin:0 8px;cursor:pointer;
+}

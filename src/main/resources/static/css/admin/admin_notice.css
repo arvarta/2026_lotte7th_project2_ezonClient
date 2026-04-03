@@ -1,0 +1,121 @@
+/* admin_notice.css */
+.notice-modal {
+    position: fixed;
+    left: 0; top: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.18);
+    display: none;
+    z-index: 9999;
+}
+
+.notice-modal-content {
+    width: 420px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 8px 30px #0002;
+    margin: 120px auto 0;
+    padding: 30px;
+    position: relative;
+    animation: modalIn 0.23s;
+}
+
+@keyframes modalIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.notice-modal-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 20px;
+    color: #222;
+}
+
+.notice-modal-content input[type="text"],
+.notice-modal-content textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1.5px solid #e3e3e6;
+    border-radius: 7px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.notice-modal-content textarea {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.notice-modal-btns {
+    text-align: right;
+    margin-top: 8px;
+}
+
+.notice-modal-close {
+    position: absolute;
+    top: 14px; right: 18px;
+    font-size: 22px;
+    color: #d8d8d8;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+.notice-modal-close:hover {
+    color: #fe4c4c;
+}
+
+.notice-list .notice-item {
+    border-bottom: 1px solid #e1e1e1;
+    padding: 12px 8px;
+}
+
+.notice-link {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: 600;
+    color: #333;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.notice-content {
+    background: #fafafa;
+    padding: 12px 16px;
+    margin-top: 8px;
+    border-radius: 8px;
+}
+
+.notice-title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #222;
+}
+
+.notice-attach {
+    display: inline-block;
+    margin-top: 8px;
+    color: #007bff;
+    text-decoration: underline;
+    font-size: 14px;
+}
+
+/* 버튼 공통 스타일 (모달 버튼, 등록/수정/삭제 버튼 공통화) */
+.btn-red {
+    background: white;
+    color: black;
+    border: 1.5px solid #fe4c4c;
+    border-radius: 7px;
+    padding: 8px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+.btn-red:hover {
+    background: #fe4c4c;
+    color: white;
+    border-color: #fe4c4c;
+}

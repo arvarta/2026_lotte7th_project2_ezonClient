@@ -1,0 +1,22 @@
+.qna-container { background: #fafafd; padding: 36px 24px 24px 24px; border-radius: 18px; }
+.qna-filter-wrap { display: flex; gap: 10px; margin-bottom: 14px; }
+.qna-btn { border: none; border-radius: 25px; padding: 8px 24px; font-size: 15px; margin-right: 4px; cursor: pointer; }
+.qna-btn-red { background: #eb2323; color: #fff; }
+.qna-btn-red-outline { background: #fff; color: #eb2323; border: 1.5px solid #eb2323; }
+.qna-btn-red.active, .qna-btn-red-outline.active { background: #eb2323; color: #fff; }
+.qna-btn-gray { background: #e7e7e7; color: #333; }
+.qna-btn.small { font-size: 14px; padding: 4px 12px; }
+.qna-search-box { background: #fff; border-radius: 10px; padding: 16px 14px 10px 14px; margin-bottom: 16px; }
+.qna-row { display: flex; align-items: center; gap: 10px; }
+.qna-label { font-weight: bold; margin-right: 6px; }
+.qna-table { width: 100%; border-collapse: collapse; background: #fff; }
+.qna-table th, .qna-table td { padding: 12px 8px; border-bottom: 1px solid #eee; text-align: center; }
+.qna-table th { background: #f6f6f9; }
+.qna-table tr:hover { background: #f9f9f9; }
+.answered { color: #eb2323; font-weight: bold; }
+.waiting { color: #888; }
+.pagination { margin: 18px 0 0 0; text-align: center; }
+.pagination a { display: inline-block; margin: 0 2px; padding: 4px 12px; border-radius: 7px; color: #eb2323; text-decoration: none; font-weight: bold; }
+.pagination a.active, .pagination a:hover { background: #eb2323; color: #fff; }
+input[type="text"], select { padding: 5px 8px; border: 1px solid #ddd; border-radius: 5px; }
+input[type="text"]:focus { border-color: #eb2323; }

@@ -1,0 +1,335 @@
+@charset "UTF-8";
+.product { max-width: 1020px; margin: 0 auto; }
+.product-main-row { display: flex; gap: 40px; align-items: flex-start; }
+.product-image-area { width: 400px; min-width: 340px; }
+.largeImgSlide { width: 100%; }
+.largeImgSlide .imgWrap { display: none; width: 100%; }
+.largeImgSlide .imgWrap img { width: 100%; border-radius: 10px; box-shadow: 0 2px 8px #0001; }
+.productVisualThumbs { display: flex; gap: 8px; margin-top: 14px; }
+.productVisualThumbs .imgWrap img { width: 68px; height: 68px; border: 2px solid #eee; cursor: pointer; border-radius: 6px; object-fit: cover; }
+.productVisualThumbs .imgWrap img:hover { border-color: #f33; }
+
+.product-info-area { flex: 1; min-width: 320px; }
+.pd-widget1__product-seller a { color: #f33; font-weight: bold;}
+.pd-widget1__product-name { font-size: 1.5em; font-weight: bold; margin-bottom: 10px; margin: 0; }
+.pd-price__info { font-size: 1.2em; margin-bottom: 12px; }
+.pd-price__info .discount { color:#f33; font-weight:bold; margin-right:10px;}
+.pd-price__info strong { font-size:1.4em; margin-right:8px;}
+.pd-price__info .originPrice { color: #999; text-decoration: line-through; font-size:1em;}
+.optionWrap { margin-bottom:20px; }
+.selectResult { margin-bottom:10px; display: flex; align-items: center; }
+.resultTitle { /* 기존 span class, 스타일 필요시 여기에 추가 */ }
+p.pd-widget1__product-seller { display: flex; justify-content: space-between; }
+.qty-btn { /* 수량증감 버튼 공통 스타일 */
+    background: #fff;
+    width: 28px;
+    height: 28px;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    color: #333;
+    transition: border 0.15s, background 0.15s;
+    line-height: 1;
+}
+.sellerInfo { display: flex; justify-content: flex-end; }
+#btnAddToCart, #btnBuyNow { text-align: center; }
+.qty-btn:hover { border-color: #f33; background: #f8f8f8;}
+#qtyInput { width:36px; text-align:center; border-radius:4px; padding:2px 0; }
+
+.selectLists { list-style:none; display:flex; gap:10px; padding: 0; margin: 0;}
+.selectLists li { cursor:pointer; padding:6px 12px; border:1px solid #ddd; border-radius:5px; background:#fafafa; }
+.selectLists li:hover { background:#f5f5f5; border-color:#f33; }
+.labelImage img { width: 32px; height: 32px; object-fit: cover; border-radius: 3px;}
+.labelTextWrap { margin-left: 6px; }
+
+.totalPriceWrap { margin: 18px 0; background: #f9f9f9; box-shadow: 0 1px 3px #0001; padding: 18px; border-radius: 12px; }
+.totalPrice { font-size: 1.1em; display: flex; justify-content: space-between; align-items: flex-start; color: #111; }
+.buttonGroup { display: flex; gap: 10px; margin-top: 12px;}
+.buttonGroup button { padding:12px 18px; border:none; border-radius:7px; font-size:1em; cursor:pointer;}
+.buttonGroup .strokeRed { border:1px solid #f33; color:#f33; background:#fff;}
+.buttonGroup .hasBgColor.bgColorRed { background:#f33; color:#fff;}
+.buttonGroup .alignLeft { text-align: left; }
+.buttonGroup .sizeLarge { font-size: 1.15em; padding: 14px 24px; }
+.buttonGroup.col4 button { flex:1; }
+
+.scrollTab.full { margin: 32px 0 16px 0;}
+.scrollTabWrapper { display:flex; gap:22px; border-top: 1px solid #eee}
+.scrollTabWrapper .targetTab { cursor:pointer; padding:10px 16px; border-bottom:2px solid transparent;}
+.scrollTabWrapper .targetTab.customActive { border-bottom:2px solid #111; color:#111;}
+.tabArea { background:#fff; border-radius: 10px; box-shadow: 0 2px 8px #0001; padding: 20px; margin-bottom: 40px;}
+.productDetailContents { font-size:1em; line-height:1.7; }
+.locationWrap { margin-bottom: 22px; }
+.locationList { display: flex;align-items: center; gap: 0; font-size: 15px; color: #888; list-style: none; padding: 0; margin-top: 10px; }
+.locationList li { display: flex; align-items: center; color: #888; }
+.locationList li.active a { color: #111; font-weight: bold; cursor: pointer; }
+.locationList li a { color: inherit; text-decoration: none; transition: color 0.15s; }
+.locationList li:not(.active) a:hover { color: #222; text-decoration: underline; }
+.locationList li:not(:last-child) { margin-right: 2px; }
+.locationList li:not(:last-child)::after { content: '>'; margin: 0 7px; color: #bbb; font-size: 15px; font-weight: normal; }
+
+/* 찜 버튼 전체 영역(투명, 크기만) */
+.wishlistBtn {
+    background: none;
+    border: none;
+    padding: 0 0 0 8px;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+}
+/* 하트 아이콘 배경 이미지 (찜 전) */
+.wishlistBtn .icon {
+    display: inline-block;
+    width: 28px;
+    height: 28px;
+    background-image: url('/img/icon_heart.svg');
+    background-size: contain;
+    background-repeat: no-repeat;
+    transition: background-image 0.2s;
+    vertical-align: middle;
+}
+/* 하트 아이콘 (찜 O, 활성화) */
+.wishlistBtn .icon.active {
+	width: 21px;
+    height: 21px;
+    background-image: url('/img/icon_heart_red.svg');
+}
+/* 접근성용 숨김 텍스트 */
+.wishlistBtn .blind {
+    position: absolute;
+    width: 1px; height: 1px;
+    margin: -1px; padding: 0;
+    overflow: hidden;
+    clip: rect(0,0,0,0);
+    border: 0;
+}
+.largeImgSlide .imgWrap { display: none; }
+.largeImgSlide .imgWrap.show { display: block; }
+
+element {
+    width: 100%;
+}
+.sellerInfo .seller .sellerInfoBtnWrap .sellerTalkBtn > button {
+    display: block;
+    font-size: 13px;
+    line-height: 19px;
+    letter-spacing: -.2px;
+    text-align: center;
+    color: #757575;
+    font-family: NotoSansKR, Malgun Gothic, arial, sans-serif;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    position: relative;
+}
+.sellerInfo .seller .sellerInfoBtnWrap .sellerTalkBtn > button:before {
+    content: "";
+    display: block;
+    margin: 3px auto 0 auto;
+    width: 20px;
+    height: 20px;
+    background: url('//static.lotteon.com/p/product/assets/img/pd_icon_comment_20x20x757575.svg') no-repeat 50%;
+    background-size: 20px;
+}
+.sellerInfo .seller .sellerInfoBtnWrap .sellerTalkBtn > button > span {
+    display: block;
+    margin-top: 2px;
+}
+/*리뷰*/
+.review-title {
+	font-size: 20px;
+	font-weight: bold;
+	margin-bottom: 20px;
+}
+.review-item {
+	display: flex;
+	gap: 16px;
+	padding: 16px 0;
+	border-bottom: 1px solid #eee;
+}
+.review-img {
+	width: 80px;
+	height: 80px;
+	object-fit: cover;
+	border: 1px solid #ddd;
+	border-radius: 6px;
+}
+.review-content {
+	flex: 1;
+}
+.review-stars {
+	color: #f5c518;
+	font-size: 18px;
+	margin-bottom: 6px;
+}
+.review-text {
+	font-size: 15px;
+	max-width: 880px;
+	white-space: nowrap;
+	overflow: hidden;
+	text-overflow: ellipsis;
+}
+.review-date {
+	font-size: 13px;
+	color: #999;
+	margin-top: 6px;
+}
+.no-review {
+	text-align: center;
+	padding: 60px 0;
+	color: #888;
+	font-size: 16px;
+}
+.paging-wrap {
+	display: flex;
+	justify-content: center;
+	margin-top: 24px;
+	gap: 6px;
+}
+
+.page-link, .page-current {
+	display: inline-block;
+	min-width: 32px;
+	height: 32px;
+	line-height: 32px;
+	text-align: center;
+	padding: 0 10px;
+	font-size: 14px;
+	color: #333;
+	border: 1px solid #ccc;
+	border-radius: 6px;
+	background-color: #fff;
+	text-decoration: none;
+	transition: all 0.2s ease;
+}
+
+.page-link:hover {
+	background-color: #f5f5f5;
+	border-color: #999;
+}
+
+.page-current {
+	font-weight: bold;
+	background-color: #333;
+	color: #fff;
+	border-color: #333;
+	cursor: default;
+}
+
+.qna-modal-overlay {
+    position: fixed; left: 0; top: 0; right:0; bottom:0; background:rgba(0,0,0,0.35); z-index:9999;
+    display: flex; justify-content: center; align-items: center;
+}
+.qna-modal {
+    background: #fff;
+    padding: 34px 28px 24px 28px;
+    border-radius: 12px;
+    box-shadow: 0 3px 24px #0002;
+    max-width: 390px; width:100%;
+    min-height: 320px;
+    position: relative;
+    animation: qnaPop 0.16s;
+}
+@keyframes qnaPop {
+  0%{ transform: scale(0.95); opacity: 0;}
+  100%{ transform: scale(1); opacity: 1;}
+}
+.qna-modal-close {
+    position: absolute; right: 16px; top: 14px; background: none; border: none; font-size: 26px; color: #888; cursor: pointer;
+}
+.qna-cancel-btn { background: #fff; color:#222; border:1px solid #ddd; border-radius:7px; height:42px;}
+.qna-submit-btn { border:none; border-radius:7px; height:42px; font-weight:bold; cursor:pointer;}
+
+.qna-list-wrap {
+    max-width: 1000px;
+    background: #fff;
+    border-radius: 14px;
+}
+.qna-title {
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 24px;
+}
+.no-qna {
+    text-align: center;
+    padding: 50px 0;
+    color: #b0b0b0;
+    font-size: 16px;
+}
+.qna-item {
+    padding: 22px 0;
+    border-bottom: 1px solid #f0f0f0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: background 0.18s;
+}
+.qna-item:last-child {
+    border-bottom: none;
+}
+.qna-item:hover {
+    background: #f8f8fc;
+}
+.qna-content-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+}
+.qna-question {
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: bold;
+}
+.qna-label {
+    font-weight: bold;
+    color: #f33;
+    margin-right: 2px;
+    font-size: 16px;
+}
+.qna-label.answered {
+    color: #1565c0;
+}
+.qna-label.waiting {
+    color: #aaa;
+}
+.qna-content {
+    color: #222;
+    font-weight: 500;
+    line-height: 1.5;
+    max-width: 540px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+.qna-meta {
+    font-size: 13px;
+    color: #888;
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
+.qna-user {
+    color: #222;
+    font-weight: bold;
+}
+.qna-answer-wrap {
+    display: flex;
+    align-items: flex-start;
+    gap: 6px;
+    padding-left: 26px;
+    font-size: 15px;
+    margin-top: 4px;
+}
+.qna-answer {
+    color: #444;
+}
+.qna-answer.waiting {
+    color: #aaa;
+    font-style: italic;
+}

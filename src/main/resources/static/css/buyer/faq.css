@@ -1,0 +1,267 @@
+.faq-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    box-sizing: border-box;
+}
+
+.faq-main {
+    width: 870px;
+    background: #fff;
+    margin: 0;
+    box-sizing: border-box;
+}
+.faq-header-row {
+    display: flex;
+    align-items: center;
+    height: 52px;
+    margin-top: 12px;
+    margin-bottom: 0;
+    padding: 0;
+}
+.faq-title {
+    font-size: 23px;
+    font-weight: 700;
+    color: #222;
+    margin-right: 18px;
+}
+.faq-divider {
+    border-bottom: 1.5px solid #222;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+.faq-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    width: 100%;
+    font-size: 0; /* 줄바꿈, 엔터로 인한 공백 전부 제거 */
+}
+.faq-item {
+    border-bottom: 1px solid #ececec;
+    background: #fff;
+    transition: background 0.12s;
+    box-sizing: border-box;
+    font-size: 16px; /* 실제 내용 글씨 크기 복원 */
+}
+.faq-item:last-child {
+    border-bottom: none;
+}
+
+/* FAQ 한 줄 정렬 핵심 */
+.faq-question-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 53px;
+    padding: 0 40px;
+    gap: 18px;
+}
+.faq-question-wrap {
+    flex: 1 1 0;
+    min-width: 1px;  /* 100% 줄바꿈 방지의 핵심 */
+    display: flex;
+    align-items: center;
+}
+.faq-question {
+    font-size: 16px;
+    font-weight: 700;
+    color: #222;
+    padding: 16px 0 13px 0;
+    line-height: 1.6;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: block;
+    max-width: 520px;
+    min-width: 0;
+}
+.faq-actions {
+    display: flex;
+    gap: 8px;
+    flex-shrink: 0;
+    align-items: center;
+    /* margin-left: 14px;  << 반드시 삭제!! */
+}
+.faq-actions .btn-faq-edit,
+.faq-actions .btn-faq-delete {
+    background: #fff;
+    color: #fe4c4c;
+    border: 1.5px solid #fe4c4c;
+    border-radius: 7px;
+    padding: 6px 15px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 1.5px 5px #fe4c4c13;
+    transition: background 0.13s, color 0.13s, border 0.13s;
+}
+.faq-actions .btn-faq-edit:hover {
+    background: #fe4c4c;
+    color: #fff;
+}
+.faq-actions .btn-faq-delete:hover {
+    background: #23252a;
+    color: #fff;
+    border-color: #23252a;
+}
+.faq-arrow {
+    display: inline-block;
+    width: 22px;
+    height: 22px;
+    background: url('/img/icon_faq_arrow.svg') no-repeat center/16px 16px;
+    transform: rotate(0deg);
+    transition: transform 0.18s;
+    opacity: 0.7;
+    flex-shrink: 0;
+}
+.faq-item.open .faq-arrow {
+    transform: rotate(180deg);
+}
+
+/* 상단 등록버튼 */
+#btnFaqWrite {
+    background: #fe4c4c;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 24px;
+    font-size: 15px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    box-shadow: 0 2px 6px #fe4c4c22;
+    cursor: pointer;
+    transition: background 0.16s, box-shadow 0.18s;
+    margin-top: 8px;
+    float: right;
+}
+#btnFaqWrite:hover {
+    background: #e8413a;
+}
+
+/* 답변 */
+.faq-answer {
+    display: none;
+    background: #f6f6f6;
+    font-size: 15px;
+    color: #444;
+    padding: 18px 40px 16px 40px;
+    border-radius: 0;
+    margin: 0;
+    line-height: 1.75;
+}
+.faq-item.open .faq-answer {
+    display: block;
+    animation: fadeIn .21s;
+}
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to   { opacity: 1; }
+}
+.faq-empty-msg {
+    width: 100%;
+    background: #fafafb;
+    color: #b0b0b0;
+    font-size: 16px;
+    text-align: center;
+    border-radius: 7px;
+    border: 1.5px dashed #e3e3e3;
+    padding: 38px 0 38px 0;
+    box-sizing: border-box;
+    margin: 20px 0 18px 0;
+    font-weight: 400;
+}
+
+
+/* ----------- FAQ 등록/수정 모달 스타일 (생략 가능) ----------- */
+#faqWriteModal {
+    display: none;
+    position: fixed;
+    left: 0; top: 0; right: 0; bottom: 0;
+    width: 100vw; height: 100vh;
+    background: rgba(0,0,0,0.18);
+    z-index: 9999;
+    transition: background 0.2s;
+}
+
+.faq-modal-content {
+    width: 410px;
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 8px 28px #0002, 0 1.5px 4px #0001;
+    margin: 110px auto 0 auto;
+    padding: 34px 30px 20px 30px;
+    position: relative;
+    animation: modalIn 0.23s;
+    font-family: '맑은 고딕', 'Malgun Gothic', Arial, sans-serif;
+}
+@keyframes modalIn {
+    from { opacity: 0; transform: translateY(40px);}
+    to   { opacity: 1; transform: translateY(0);}
+}
+.faq-modal-content h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    letter-spacing: -1px;
+    color: #23252a;
+}
+.faq-modal-content input[type="text"],
+.faq-modal-content textarea {
+    width: 100%;
+    background: #fafbfc;
+    border: 1.5px solid #e3e3e6;
+    border-radius: 8px;
+    font-size: 15px;
+    color: #222;
+    padding: 13px 12px;
+    margin-bottom: 14px;
+    outline: none;
+    box-sizing: border-box;
+    transition: border 0.14s;
+}
+.faq-modal-content input[type="text"]:focus,
+.faq-modal-content textarea:focus {
+    border-color: #fe4c4c;
+    background: #fdf5f5;
+}
+.faq-modal-content textarea {
+    resize: vertical;
+    min-height: 80px;
+    max-height: 240px;
+}
+.faq-modal-content .faq-modal-btns {
+    text-align: right;
+    margin-top: 4px;
+}
+.faq-modal-content button[type="button"],
+.faq-modal-content button[type="submit"] {
+    background: #fe4c4c;
+    color: #fff;
+    border: none;
+    border-radius: 7px;
+    padding: 8px 21px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-left: 6px;
+    transition: background 0.16s, box-shadow 0.18s;
+    box-shadow: 0 2px 6px #fe4c4c22;
+}
+.faq-modal-content button[type="button"]:hover,
+.faq-modal-content button[type="submit"]:hover {
+    background: #e8413a;
+}
+.faq-modal-content .faq-modal-close {
+    position: absolute;
+    top: 16px; right: 22px;
+    background: none;
+    border: none;
+    font-size: 22px;
+    color: #e2b8b6;
+    cursor: pointer;
+    transition: color 0.15s;
+}
+.faq-modal-content .faq-modal-close:hover {
+    color: #fe4c4c;
+}
